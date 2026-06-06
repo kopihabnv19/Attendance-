@@ -7,7 +7,7 @@ import plotly.express as px
 # GEMINI API KEY
 # =====================================================
 
-GEMINI_API_KEY = "AQ.Ab8RN6KG10Yyp84wUUeZgiylL63KKFQJGxBdByv82PUtH8HjHw"
+GEMINI_API_KEY = "AQ.Ab8RN6Kiuayp5WHpA4-i04uW9yh36dHx8cSWABkEuLnFte14Fg"
 
 if GEMINI_API_KEY:
     genai.configure(api_key=GEMINI_API_KEY)

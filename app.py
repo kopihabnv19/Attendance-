@@ -3,7 +3,7 @@ import pandas as pd
 import google.generativeai as genai
 import plotly.express as px
 
-# =====================================================
+# ====================================================
 # GEMINI API KEY
 # =====================================================
 
